@@ -2,7 +2,7 @@
 ## 69104022073
 
 ## How to Git101
-git init = ตืดตั้ง git
+git init = ตืดตั้ง git \n
 git add README.md = เพิ่มไฟล์ README.md
 git add . = เลือกไฟล์ทั้งหมด
 git status = ตรวจเช็คสถานะ git
