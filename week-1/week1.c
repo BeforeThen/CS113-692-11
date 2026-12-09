@@ -25,4 +25,5 @@ void main()
    float x = 1/2;
    float y = 1.0/2;
    printf("%f %f\n", x, y);
+   printf("%d\n",sizeof(double));
 }

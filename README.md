@@ -1,5 +1,29 @@
 # CS113 - 692
 ## 69104022073
 
-## WEEK 1
-เรียนอะรไรมาบ้าง
+## How to Git101
+git init = ตืดตั้ง git
+git add README.md = เพิ่มไฟล์ README.md
+git add . = เลือกไฟล์ทั้งหมด
+git status = ตรวจเช็คสถานะ git
+git commit -m "<คำอธิบาย>" = คำอธิบายไฟล์เมื่ออัปเดตขึ้น github
+git branch -M main = ใข้ branch เป็น main
+git remote add origin <ลิ้ง github ที่ต้องการอัปไฟล์> = เลือกว่าจะอัปไฟล์ลงใน repository ไหน
+git push / git push -u origin main = อัปไฟล์ลงบน github
+git config --list = ตรวจสอบ config
+
+git clone <git-url> = clone repository ที่ต้องการ
+git pull / git pull origin main = อัปเดตไฟล์บน github
+
+ไฟล์ .gitignore = สำหรับบันทึกไฟล์ไม่ต้องการให้ git upload ขึ้น github
+
+## Week1
+| type | คำสั่ง | byte |
+| :--- | :---: | ---: |
+| int | %d | 4 |
+| float | %f | 4 |
+| char | %c | 1 |
+| long | %l | 8 |
+| double | | 8 |
+
+ใส่ unsigned ไว้หน้า type จะเป็นการเอาแค่จำนวนบวกกับศูนย์
