@@ -2,18 +2,20 @@
 ## 69104022073
 
 ## How to Git101
-git init = ตืดตั้ง git \n
-git add README.md = เพิ่มไฟล์ README.md
-git add . = เลือกไฟล์ทั้งหมด
-git status = ตรวจเช็คสถานะ git
-git commit -m "<คำอธิบาย>" = คำอธิบายไฟล์เมื่ออัปเดตขึ้น github
-git branch -M main = ใข้ branch เป็น main
-git remote add origin <ลิ้ง github ที่ต้องการอัปไฟล์> = เลือกว่าจะอัปไฟล์ลงใน repository ไหน
-git push / git push -u origin main = อัปไฟล์ลงบน github
-git config --list = ตรวจสอบ config
+```bash
+git init #เริ่มต้นสร้าง repository ในโฟลเดอร์
+git add README.md #เพิ่มไฟล์ README.md
+git add . #เลือกไฟล์ทั้งหมด
+git status #ตรวจสอบสถานะ git
+git commit -m "<คำอธิบาย>" #คำอธิบายไฟล์เมื่ออัปเดตขึ้น github
+git branch -M main #ใข้ branch เป็น main
+git remote add origin <ลิ้ง github ที่ต้องการอัปไฟล์> #เลือกว่าจะอัปไฟล์ลงใน repository ไหน
+git push / git push -u origin main #อัปไฟล์ลงบน github
+git config --list #ตรวจสอบ config
 
-git clone <git-url> = clone repository ที่ต้องการ
-git pull / git pull origin main = อัปเดตไฟล์บน github
+git clone <git-url> #clone repository ที่ต้องการ
+git pull / git pull origin main #อัปเดตไฟล์บน github
+```
 
 ไฟล์ .gitignore = สำหรับบันทึกไฟล์ไม่ต้องการให้ git upload ขึ้น github
 
