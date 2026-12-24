@@ -3,7 +3,8 @@
 #include <math.h>
 int fibo(int n)
 {
-    int result = (pow(1+sqrt(5), n) + pow(1-sqrt(5), n))/(pow(2, n) * sqrt(5));
+    int result;
+    result =  (pow(1+sqrt(5), n) - pow(1-sqrt(5), n))/(pow(2, n) * sqrt(5));
     return result;
 }
 int main()
@@ -13,7 +14,7 @@ int main()
     int n, i;
     n = atoi(input_n);
     for ( i=0; i<=n; i++){
-        printf("F(%d) = %d", i, fibo(i));
+        printf("F(%d) = %d\n", i, fibo(i));
     } 
 
     return 0;
